@@ -1,0 +1,10 @@
+.navbar{
+    background-color: maroon;
+   color: whitesmoke;
+}
+
+.navbar a{
+    color: whitesmoke;
+    text-decoration: none;
+    padding: 20px;
+}
